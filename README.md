@@ -1,5 +1,7 @@
 [中文](README.md) | [English](README.en.md)
 
+> **随机过程期末实验**　[实验报告](course/report.pdf) · [代码与复现说明](course/README.md) · [结果与图表](course/results/) · [次日预测程序](course/student/solution.py)
+
 <div align="center">
 
 # 🌙 明月 · 万象

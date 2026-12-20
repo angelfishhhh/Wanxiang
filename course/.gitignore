@@ -1,0 +1,6 @@
+**/train.csv
+**/.venv/
+*.zip
+*.log
+__pycache__/
+*.pyc

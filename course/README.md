@@ -1,6 +1,6 @@
 # 随机过程期末实验 · 次日光伏功率预测
 
-[实验报告 PDF](report.pdf) · [报告源文件](report.typ) · [结果表与图片](results/) · [第三题预测入口](student/solution.py)
+[实验报告 PDF](report.pdf) · [汇报 PPT](万象光伏日前功率预测｜随机过程期末汇报.pptx) · [报告源文件](report.typ) · [结果表与图片](results/) · [第三题预测入口](student/solution.py)
 
 本目录对应 [angelfishhhh/Wanxiang](https://github.com/angelfishhhh/Wanxiang) 个人 Fork。上游实验起点为 [065315c](https://github.com/SLAI-wanxiang-automl/Wanxiang/tree/065315cc5542dcdc6963332a47c5f21e691dbae8)。保留上游评测代码，课程新增代码与产物放在本目录。下文路径均相对于仓库根目录或解压后的同级目录。
 

@@ -1,6 +1,6 @@
 [中文](README.md) | [English](README.en.md)
 
-> **随机过程期末实验**　[实验报告](course/report.pdf) · [代码与复现说明](course/README.md) · [结果与图表](course/results/) · [次日预测程序](course/student/solution.py)
+> **随机过程期末实验**　[实验报告](course/report.pdf) · [汇报 PPT](course/万象光伏日前功率预测｜随机过程期末汇报.pptx) · [代码与复现说明](course/README.md) · [结果与图表](course/results/) · [次日预测程序](course/student/solution.py)
 
 <div align="center">
 
